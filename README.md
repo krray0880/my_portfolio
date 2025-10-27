@@ -1,6 +1,6 @@
  Привет! Меня зовут [Кристина Раевская]
 
-![Моя фотография](https://drive.google.com/file/d/17txNTOzI6XeX6C8N9zOT1JnxL4mXtVN6/view?usp=sharing)
+![Моя фотография](myphoto.jpg)
 
 ## Обо мне
 
